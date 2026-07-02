@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mensajería Simple</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="chat-container">
+    <header>
+      <h1>Mensajería</h1>
+      <p>Envía y guarda mensajes en un servidor simple.</p>
+    </header>
+
+    <section class="messages-panel">
+      <ul id="message-list" class="message-list"></ul>
+    </section>
+
+    <form id="message-form" class="message-form">
+      <div class="field-group">
+        <label for="sender">Tu nombre</label>
+        <input id="sender" name="sender" type="text" placeholder="Ej. María" required />
+      </div>
+
+      <div class="field-group">
+        <label for="text">Mensaje</label>
+        <textarea id="text" name="text" rows="3" placeholder="Escribe tu mensaje" required></textarea>
+      </div>
+
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
